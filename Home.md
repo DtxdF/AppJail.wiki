@@ -5,3 +5,5 @@ AppJail is an open-source BSD-3 licensed framework entirely written in `sh(1)` a
 Its goals are to simplify life for sysadmins and developers by providing a unified interface that automates the jail workflow by combining the base FreeBSD tools.
 
 AppJail offers simple ways to do complex things.
+
+# How-to...
