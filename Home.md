@@ -1,1 +1,1 @@
-Welcome to the AppJail wiki!
+Welcome to the `AppJail` wiki!
