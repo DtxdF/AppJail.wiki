@@ -8,4 +8,4 @@ AppJail offers simple ways to do complex things.
 
 # How-to...
 
-* [...run an application from a FreeBSD jail as a host application](./app_jail)
+* [...run an application from a FreeBSD jail like a host application](./app_jail)
