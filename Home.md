@@ -7,3 +7,5 @@ Its goals are to simplify life for sysadmins and developers by providing a unifi
 AppJail offers simple ways to do complex things.
 
 # How-to...
+
+* [...run an application from a FreeBSD jail as a host application](./app_jail)
