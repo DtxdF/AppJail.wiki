@@ -34,6 +34,7 @@ AppJail offers simple ways to do complex things.
 # How-to...
 
 * [...run an application from a FreeBSD jail like a host application](./app_jail)
+* [...use a custom repository in a jail with poudriere](./repo)
 
 # Supporting
 
