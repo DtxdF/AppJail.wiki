@@ -34,3 +34,8 @@ AppJail offers simple ways to do complex things.
 # How-to...
 
 * [...run an application from a FreeBSD jail like a host application](./app_jail)
+
+# Supporting
+
+* [Telegram](https://t.me/appjail)
+* [Issues](../issues)
