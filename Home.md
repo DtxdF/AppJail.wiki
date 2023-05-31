@@ -22,7 +22,7 @@ AppJail offers simple ways to do complex things.
 | Linux containers | Yes  | Yes | ?? | Yes | ?? | Linux containers |
 | Network management | Virtual networks, Bridges  | No | Subnet, requires `sysutils/potnet` | No | No | Network management |
 | Jail dependency | Yes | No | Yes | Yes | No | Jail dependency |
-| Supervisor | Yes | No | No | No | No | Supervisor |
+| Supervisor | Yes (Healthcheckers) | No | No | No | No | Supervisor |
 | Log management | Yes | No | No | No | No | Log management |
 | Parse `jail.conf(5)` file for syntax errors | Yes | Not supported | Yes | Yes | Yes | Parse `jail.conf(5)` file for syntax errors |
 | Volume management | Yes | No | Basic, Only supported when using the `fscomp` feature | Basic | No | Volume management |
