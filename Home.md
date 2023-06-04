@@ -39,7 +39,7 @@ AppJail offers simple ways to do complex things.
 * [...migrate FreeBSD jails from other frameworks to AppJail](./migrate)
 * [...develop a Python application with AppJail](./pyapp)
 
-# Supporting
+# Support
 
 * [Telegram](https://t.me/appjail)
 * [Issues](../issues)
