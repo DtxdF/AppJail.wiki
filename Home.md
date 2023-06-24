@@ -38,6 +38,7 @@ AppJail offers simple ways to do complex things.
 * [...use a custom repository in a jail with poudriere](./repo)
 * [...migrate FreeBSD jails from other frameworks to AppJail](./migrate)
 * [...develop a Python application with AppJail](./pyapp)
+* [...use tmpfs as AppJail's temporary directory](./tmpdir)
 
 # Support
 
