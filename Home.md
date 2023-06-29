@@ -12,7 +12,7 @@ AppJail offers simple ways to do complex things.
 | --- | --- | --- | --- | --- | --- | --- |
 | ZFS support | supported | supported | required | required | supported | ZFS support |
 | Language | C, Bourne Shell | Bourne Shell | Rust, Bourne Shell | Python | Bourne Shell | Language |
-| Automation | Makejail, Initscripts | Templates | Flavours, Images | Plugins | Flavours | Automation |
+| Automation | Makejail, Initscripts, Images | Templates | Flavours, Images | Plugins | Flavours | Automation |
 | Jail Type | clone, copy, tiny, thin, thick, empty, linux+debootstrap | thin, thick, vnet, Linux, empty | thick | clone, basejail, template, empty, thick | thin | Jail Type |
 | VNET | Supported | Supported | Supported | Supported | Not Supported | VNET |
 | Dynamic firewall | Yes | Requires a loopback interface | Yes | No | No | Dynamic firewall |
