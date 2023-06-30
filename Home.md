@@ -28,7 +28,7 @@ AppJail offers simple ways to do complex things.
 | Volume management | Yes | No | Basic, Only supported when using the `fscomp` feature | Basic | No | Volume management |
 | Parallel startup | Yes (Healthcheckers, jails & NAT) | No | No | No | No | Parallel startup |
 | Netgraph | Yes  | No | No | No | No | Netgraph |
-| Startup order control | Yes  | No | Yes, but don't support priorities | Yes | No | Startup order control |
+| Startup order control | Yes  | No | Yes, but don't support priorities | Yes | Yes, using `rcorder(8)` | Startup order control |
 | X11 support | Yes  | No | No | No | No | X11 support |
 | import/export | Yes  | Yes | Yes | Yes | Yes | import/export |
 
