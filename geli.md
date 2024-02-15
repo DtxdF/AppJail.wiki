@@ -149,7 +149,7 @@ main "$@"
 
 **mount.sh**:
 
-```
+```sh
 #!/bin/sh
 
 main()
@@ -210,7 +210,7 @@ main "$@"
 
 **umount.sh**:
 
-```
+```sh
 #!/bin/sh
 
 main()
