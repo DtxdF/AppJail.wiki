@@ -105,7 +105,7 @@ main()
 
 	echo "Creating key ..."
 
-	dd if=/dev/random of="${keyfile}" bs="${keylen}b" count=1 status=progress || exit $?
+	dd if=/dev/random of="${keyfile}" bs="${keylen}" count=1 status=progress || exit $?
 	
 	echo "Creating image ..."
 
@@ -434,12 +434,12 @@ Creating key ...
 
 1+0 records in
 1+0 records out
-32768 bytes transferred in 0.000819 secs (40000586 bytes/sec)
+64 bytes transferred in 0.001864 secs (34328 bytes/sec)
 Creating image ...
-  44040192 bytes (44 MB, 42 MiB) transferred 4.130s, 11 MB/s
+  49283072 bytes (49 MB, 47 MiB) transferred 5.122s, 9621 kB/s
 48+0 records in
 48+0 records out
-50331648 bytes transferred in 4.886050 secs (10301092 bytes/sec)
+50331648 bytes transferred in 5.145210 secs (9782235 bytes/sec)
 Initializing ...
 
 Metadata backup for provider md0 can be found in /var/backups/md0.eli
@@ -449,12 +449,12 @@ and can be restored with the following command:
 
 Attaching ...
 Wiping ...
-dd: /dev/md0.eli: short write on character device81s, 2045 kB/s
+dd: /dev/md0.eli: short write on character device17s, 2057 kB/s
 dd: /dev/md0.eli: end of device
 
 24+0 records in
 23+1 records out
-25165312 bytes transferred in 12.190345 secs (2064364 bytes/sec)
+25165312 bytes transferred in 12.620492 secs (1994004 bytes/sec)
 Formatting ...
 /dev/md0.eli: 24.0MB (49144 sectors) block size 32768, fragment size 4096
         using 4 cylinder groups of 6.00MB, 192 blks, 768 inodes.
