@@ -197,6 +197,8 @@ main()
 
 	geli attach -p -k "${master_keys}/${name}.key" "${unit}" || exit $?
 
+	fsck -p "/dev/${unit}.eli" || exit $?
+
 	mount "/dev/${unit}.eli" "${mountpoint}" || exit $?
 }
 
