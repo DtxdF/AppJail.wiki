@@ -192,10 +192,17 @@ main()
 		exit 1
 	fi
 
+	local keyfile="${master_keys}/${name}.key"
+
+	if [ ! -f "${keyfile}" ]; then
+		echo "${name}: key not found."
+		exit 1
+	fi
+
 	local unit
 	unit=`mdconfig -a -t vnode -f "${image}"` || exit $?
 
-	geli attach -p -k "${master_keys}/${name}.key" "${unit}" || exit $?
+	geli attach -p -k "${keyfile}" "${unit}" || exit $?
 
 	fsck -p "/dev/${unit}.eli" || exit $?
 
