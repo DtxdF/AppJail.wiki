@@ -200,11 +200,23 @@ main()
 	fi
 
 	local unit
+	unit=`mdconfig -l -n -f "${image}"`
+
+	local unit_total
+	unit_total=`echo ${unit} | wc -w`
+
+	if [ ${unit_total} -gt 0 ]; then
+		echo "${name}: There are many memory disk instances for this image."
+		exit 1
+	fi
+
 	unit=`mdconfig -a -t vnode -f "${image}"` || exit $?
 
 	geli attach -p -k "${keyfile}" "${unit}" || exit $?
 
 	fsck -p "/dev/${unit}.eli" || exit $?
+
+	geli detach -l "${unit}" || exit $?
 
 	mount "/dev/${unit}.eli" "${mountpoint}" || exit $?
 }
@@ -261,9 +273,25 @@ main()
 	umount "${mountpoint}" || exit $?
 
 	local unit
-	unit=`mdconfig -l -n -f "${image}" | tr -d ' '` || exit $?
+	unit=`mdconfig -l -n -f "${image}"`
 
-	geli detach "md${unit}.eli" || exit $?
+	local unit_total
+	unit_total=`echo ${unit} | wc -w`
+
+	if [ ${unit_total} -eq 0 ]; then
+		echo "${name}: There is no memory disk allocated for this image."
+		exit 1
+	elif [ ${unit_total} -gt 1 ]; then
+		echo "${name}: There are many memory disk instances for this image."
+		exit 1
+	fi
+
+	# Remove trailing space.
+	unit=`echo ${unit}`
+
+	if [ -c "/dev/md${unit}.eli" ]; then
+		geli detach "md${unit}.eli" || exit $?
+	fi
 
 	mdconfig -du "${unit}" || exit $?
 }
