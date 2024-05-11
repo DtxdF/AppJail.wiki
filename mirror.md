@@ -248,61 +248,87 @@ appjail-mirror:
 
 1. Enter the address in your browser where Gitea listens. Since I am using a different computer to host the Director project than the one I use to write this article, I put the external address `http://192.168.1.107:3000`.
 
-
-![](./assets/screenshots/mirror/shot1.png)
+<p align="center">
+    <img src="assets/screenshots/mirror/shot1.png" />
+</p>
 
 2. Create a new account on your Gitea instance.
 
-![](./assets/screenshots/mirror/shot2.png)
+<p align="center">
+    <img src="assets/screenshots/mirror/shot2.png" />
+</p>
 
 3. Wait until the home page loads completely.
 
-![](./assets/screenshots/mirror/shot3.png)
+<p align="center">
+    <img src="assets/screenshots/mirror/shot3.png" />
+</p>
 
 4. Let's create a new migration in *"+ > New Migration."*
 
-![](./assets/screenshots/mirror/shot4.png)
+<p align="center">
+    <img src="assets/screenshots/mirror/shot4.png" />
+</p>
 
 5. We will use a repository hosted on Github, so select it.
 
-![](./assets/screenshots/mirror/shot5.png)
+<p align="center">
+    <img src="assets/screenshots/mirror/shot5.png" />
+</p>
 
 6. You can use any repository you want, but for simplicity I will use `hello`, which is designed for educational purposes.
 
-![](./assets/screenshots/mirror/shot6.png)
+<p align="center">
+    <img src="assets/screenshots/mirror/shot6.png" />
+</p>
 
 7. Press *"Migrate Repository"*
 
-![](./assets/screenshots/mirror/shot7.png)
+<p align="center">
+    <img src="assets/screenshots/mirror/shot7.png" />
+</p>
 
 8. Wait until the repository home page loads completely.
 
-![](./assets/screenshots/mirror/shot8.png)
+<p align="center">
+    <img src="assets/screenshots/mirror/shot8.png" />
+</p>
 
 9. Copy the repository URL.
 
-![](./assets/screenshots/mirror/shot9.png)
+<p align="center">
+    <img src="assets/screenshots/mirror/shot9.png" />
+</p>
 
 10. Clone the repository using `git-clone(1)`, `cd` into the repository directory, identify the files that need to be changed and see where the current images are.
 
-![](./assets/screenshots/mirror/shot10.png)
+<p align="center">
+    <img src="assets/screenshots/mirror/shot10.png" />
+</p>
 
 11. Download the image to the mirror server, specifically where the web server listens.
 
-![](./assets/screenshots/mirror/shot11.png)
+<p align="center">
+    <img src="assets/screenshots/mirror/shot11.png" />
+</p>
 
 12. Change the files to point to the new URL.
 
-![](./assets/screenshots/mirror/shot12.png)
+<p align="center">
+    <img src="assets/screenshots/mirror/shot12.png" />
+</p>
 
 13. Commit and push the changes.
 
-![](./assets/screenshots/mirror/shot13.png)
-
+<p align="center">
+    <img src="assets/screenshots/mirror/shot13.png" />
+</p>
 
 14. Test.
 
-![](./assets/screenshots/mirror/shot14.png)
+<p align="center">
+    <img src="assets/screenshots/mirror/shot14.png" />
+</p>
 
 ## Making changes to an image
 
