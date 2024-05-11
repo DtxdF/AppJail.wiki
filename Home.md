@@ -15,6 +15,7 @@ Its goals are to simplify life for sysadmins and developers by providing a unifi
 * [...use tmpfs as AppJail's temporary directory](./tmpdir)
 * [...use ZFS inside a jail](./zfs)
 * [...use geli(8) with AppJail](./geli)
+* [...create a private AppJail mirror](./mirror)
 
 # Support
 
