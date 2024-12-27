@@ -16,6 +16,7 @@ Its goals are to simplify life for sysadmins and developers by providing a unifi
 * [...use ZFS inside a jail](./zfs)
 * [...use geli(8) with AppJail](./geli)
 * [...create a private AppJail mirror](./mirror)
+* [...create a VM using an AppJail image](./vm_image)
 
 # Support
 
