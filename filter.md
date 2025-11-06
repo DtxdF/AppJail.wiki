@@ -161,7 +161,7 @@ Hello, world!
 **Client**:
 
 ```console
-appjail cmd jexec nc-client nc -v 10.0.0.5 8484
+# appjail cmd jexec nc-client nc -v 10.0.0.5 8484
 Connection to 10.0.0.5 8484 port [tcp/*] succeeded!
 Hello, world!
 
