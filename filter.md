@@ -83,7 +83,7 @@ antispoof for lo0
 #
 block in
 pass out
-pass in inet proto icmp
+pass in proto icmp
 
 #
 # This is not necessary, since in the previous rule we are already blocking all
