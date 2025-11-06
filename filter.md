@@ -58,8 +58,8 @@ table <rfc6890> const { 0.0.0.0/8 10.0.0.0/8 100.64.0.0/10 127.0.0.0/8 169.254.0
 # Options that may or may not make sense for you.
 #
 set skip on lo
-set block-policy drop
-set fail-policy drop
+set block-policy return
+set fail-policy return
 #
 # I use pflog0 when debugging, but as you see below, the ```log``` option is not
 # used in any rule.
