@@ -18,6 +18,7 @@ Its goals are to simplify life for sysadmins and developers by providing a unifi
 * [...create a private AppJail mirror](./mirror)
 * [...create a VM using an AppJail image](./vm_image)
 * [...use tailscale and Virtual Networks](./tailnet)
+* [...filter network traffic](./filter)
 
 # Support
 
