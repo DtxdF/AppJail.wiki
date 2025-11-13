@@ -120,6 +120,13 @@ sysctl net.link.bridge.pfil_member=1
 sysctl net.link.bridge.pfil_bridge=1
 ```
 
+The above tunables may not be modified unless you have already loaded `if_bridge(4)` before the sysctl's rc script is executed, so you must include the following in your `loader.conf(5)`:
+
+```
+if_bridge_load="YES"
+bridgestp_load="YES"
+```
+
 ## Security Groups
 
 Security groups are a hook that can dynamically add and remove rules to the `appjail-filter/jail/*` anchor using labels defined in the jail. Rules are loaded before the jail starts and removed before it stops.
