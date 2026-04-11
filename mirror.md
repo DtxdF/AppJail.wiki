@@ -100,7 +100,7 @@ cloned_interfaces="tap0"
 # AppJail (DNS)
 appjail_dns_enable="YES"
 ifconfig_tap0_name="ajdns"
-ifconfig_ajdns="inet 172.0.0.1/32"
+ifconfig_ajdns="inet 172.16.0.1/32"
 
 # AppJail
 appjail_enable="YES"
@@ -131,7 +131,7 @@ DEFAULT_RESOLV_CONF="/usr/local/etc/appjail/resolv.conf"
 **/usr/local/etc/appjail/resolv.conf**:
 
 ```
-nameserver 172.0.0.1
+nameserver 172.16.0.1
 ```
 
 **.config/appjail-reproduce/config.conf**:
