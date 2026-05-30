@@ -19,6 +19,7 @@ Its goals are to simplify life for sysadmins and developers by providing a unifi
 * [...create a VM using an AppJail image](./vm_image)
 * [...use tailscale and Virtual Networks](./tailnet)
 * [...filter network traffic](./filter)
+* [...create an aarch64 jail on a amd64 host](./aarch64)
 
 # Support
 
