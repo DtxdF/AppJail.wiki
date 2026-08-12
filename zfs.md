@@ -22,14 +22,17 @@ In AppJail the configuration file used by each jail is called Template, we need 
 ```
 exec.start: "/bin/sh /etc/rc"
 exec.stop: "/bin/sh /etc/rc.shutdown jail"
-allow.mount
-allow.mount.zfs
-enforce_statfs: 1
+mount.devfs
+persist
 ${dataset}: zroot/jailed
-exec.poststart: "zfs jail ${name} ${dataset}"
-exec.poststart+: "appjail cmd jexec ${name} zfs list -Hro name ${dataset} | xargs -L 1 appjail cmd jexec ${name} zfs mount"
-exec.prestop: "appjail cmd jexec ${name} zfs list -Hro name ${dataset} | tail -r | xargs -L 1 appjail cmd jexec ${name} zfs umount"
-exec.prestop+: "zfs unjail ${name} ${dataset}"
+zfs.dataset: ${dataset}
+allow.mount.zfs
+allow.mount
+enforce_statfs: 1
+exec.poststart+: "jexec -l ${name} zfs list -Hro name ${dataset} | xargs -L 1 jexec -l ${name} zfs mount"
+exec.prestop+: "jexec -l ${name} zfs list -Hro name ${dataset} | tail -r | xargs -L 1 jexec -l ${name} zfs umount"
+# optional
+zfs.mount_snapshot
 ```
 
 We already have all the requirements to delegate a ZFS dataset, so we can proceed to create the jail, but with some important options.
