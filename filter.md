@@ -41,12 +41,6 @@ Before proceeding, consider your threat model, or at least how much access shoul
 
 ```
 #
-# The following macros should correspond to ```appjail network list```:
-#
-appjail_bridge = "ajnet"
-appjail_network = "10.0.0.0/10"
-
-#
 # See https://www.rfc-editor.org/rfc/rfc6890.html
 #
 table <rfc6890> const { 0.0.0.0/8 10.0.0.0/8 100.64.0.0/10 127.0.0.0/8 169.254.0.0/16          \
@@ -91,12 +85,15 @@ pass in proto { icmp, icmp6 }
 # since we can copy-paste it into other hosts that do not block all incoming packets,
 # but want to block all incoming packets for jails.
 #
-block in on $appjail_bridge from <rfc6890>
+# Please note that ```appjail_bridge``` is an ifconfig(8) group that AppJail
+# automatically adds when creating a bridge for virtual networks.
+#
+block in on appjail_bridge from <rfc6890>
 #
 # This is crucial because with this rule we allow Internet access, but not to other
 # hosts on the same network as the host.
 #
-pass in on $appjail_bridge from $appjail_network to ! <rfc6890>
+pass in on appjail_bridge from (appjail_bridge:network) to ! <rfc6890>
 
 #
 # The anchor used by ```security-group```.
@@ -278,7 +275,7 @@ Of course, we need to modify our `pf.conf(5)` a bit for the above example to wor
 ```
 table <private-jails> persist
 ...
-block in on $appjail_bridge from <private-jails> to ! <rfc6890>
+block in on appjail_bridge from <private-jails> to ! <rfc6890>
 ```
 
 ## Notes
