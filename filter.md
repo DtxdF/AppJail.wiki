@@ -85,7 +85,7 @@ pass in proto { icmp, icmp6 }
 # since we can copy-paste it into other hosts that do not block all incoming packets,
 # but want to block all incoming packets for jails.
 #
-# Please note that ```appjail_bridge``` is an ifconfig(8) group that AppJail
+# Please note that ```appjail_bridge``` is an ```ifconfig(8)``` group that AppJail
 # automatically adds when creating a bridge for virtual networks.
 #
 block in on appjail_bridge from <rfc6890>
