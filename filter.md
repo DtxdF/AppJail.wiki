@@ -80,6 +80,15 @@ pass out
 pass in proto { icmp, icmp6 }
 
 #
+# By default, any user on the host can connect to any jail. This may or may not
+# be desirable. This by default to emulate the same behavior that occurs when a
+# service is deployed on the host (that is, any user can connect to that service).
+# It is recommended to enable the rule described below when deploying services
+# without authentication and you want to allow access to that service only by UID.
+#
+#block out on appjail_bridge user > 0
+
+#
 # This is not necessary, since in the previous rule we are already blocking all
 # incoming traffic on all interfaces, but it is useful to have the following rule,
 # since we can copy-paste it into other hosts that do not block all incoming packets,
